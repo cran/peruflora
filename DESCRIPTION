@@ -1,0 +1,29 @@
+Package: peruflora
+Title: Integrate Peruvian Flora Taxonomy and Conservation Sources
+Version: 0.1.0
+Authors@R: 
+    person("Paul E.", "Santos Andrade", , "paulefrens@gmail.com",
+           role = c("aut", "cre", "cph"),
+           comment = c(ORCID = "0000-0002-6635-0375"))
+Description: Cross-references plant names against four independent Peruvian
+    flora packages covering CITES listings, current endemic taxa, the historical
+    Red Book of endemic plants, and Supreme Decree 043-2006-AG. Returns
+    source-level matching evidence and a compact summary while retaining
+    uncertainty and source provenance.
+License: MIT + file LICENSE
+Depends: R (>= 4.1.0)
+Imports: citesperu (>= 0.1.0), cli, peruflorads43 (>= 0.2.3), ppendemic
+        (>= 0.2.2), redbookperu (>= 0.1.0), tibble
+Suggests: testthat (>= 3.0.0)
+Config/roxygen2/version: 8.1.1
+Config/testthat/edition: 3
+Encoding: UTF-8
+URL: https://github.com/PaulESantos/peruflora
+BugReports: https://github.com/PaulESantos/peruflora/issues
+NeedsCompilation: no
+Packaged: 2026-11-16 00:32:02 UTC; PC
+Author: Paul E. Santos Andrade [aut, cre, cph] (ORCID:
+    <https://orcid.org/0000-0002-6635-0375>)
+Maintainer: Paul E. Santos Andrade <paulefrens@gmail.com>
+Repository: CRAN
+Date/Publication: 2026-12-09 09:20:02 UTC
